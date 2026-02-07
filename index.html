@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Smart To Do List</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+  <div class="container">
+    <h1>To Do List</h1>
+    <h4><center>Jadi gini, aku mau gini, adalah pokoknya...</center></h4>
+
+    <div class="form">
+      <input type="text" id="taskInput" placeholder="Tulis tugas...">
+      
+      <select id="category">
+        <option value="Kuliah">Kuliah</option>
+        <option value="Kerja">Kerja</option>
+        <option value="Konten">Konten</option>
+        <option value="Pribadi">Pribadi</option>
+        <option value="Tugas">Tugas</option>
+      </select>
+
+      <input type="date" id="deadline">
+
+      <select id="priority">
+        <option value="low">Low</option>
+        <option value="medium">Medium</option>
+        <option value="high">High</option>
+      </select>
+
+      <button onclick="addTask()">Tambah</button>
+    </div>
+
+    <div class="progress-container">
+      <div id="progressBar"></div>
+    </div>
+    <p id="progressText"></p>
+
+    <ul id="taskList"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

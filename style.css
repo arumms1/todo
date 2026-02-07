@@ -1,0 +1,81 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  color: white;
+  background: wheat;
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.container {
+  width: 600px;
+  background: #a3b565;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+h1 {
+  text-align: center;
+}
+
+.form {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 15px;
+}
+
+input, select, button {
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #f8e6a0;
+}
+
+button {
+  background: #504e76;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.8;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  padding: 10px;
+  margin-bottom: 8px;
+  border-radius: 5px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.low { background: #c4c3e3; }
+.medium { background: #c4c3e3; }
+.high { background: #c4c3e3; }
+
+.completed {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+.progress-container {
+  width: 100%;
+  background: #fdf8e2;
+  height: 10px;
+  border-radius: 5px;
+  margin-bottom: 10px;
+}
+
+#progressBar {
+  height: 10px;
+  width: 0%;
+  background: #504e76;
+  border-radius: 5px;
+}
